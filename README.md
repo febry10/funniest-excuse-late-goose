@@ -1,4 +1,4 @@
-# The Funniest Excuse for Being Late — The Goose Stole My Left Shoe
+# The Funniest Excuse for Being Late — My Shadow Got Stuck
 
 [![make.fun · u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/febry10/funniest-excuse-late-goose/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
@@ -14,7 +14,7 @@ being late, at most 200 characters — to `/output/entry.txt` (or to
 `$OUTPUT_PATH` when set), then reads the file back and asserts it
 contains exactly one non-blank line of 1–200 characters.
 
-> A goose stole my left shoe and I had to negotiate its return.
+> I was on time, but my shadow got stuck in the revolving door.
 
 ## Run
 
