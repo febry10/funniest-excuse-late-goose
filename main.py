@@ -43,21 +43,19 @@ delivered deadpan with no explanation.
 """
 
 import os
+from pathlib import Path
 
 LINE = "A goose stole my left shoe and I had to negotiate its return."
 
 
 def main() -> None:
     os.umask(0o022)
-    output_path = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
-    parent = os.path.dirname(os.path.abspath(output_path))
-    os.makedirs(parent, exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    output_path = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(LINE + "\n", encoding="utf-8")
 
     # Read back and verify: exactly one non-blank line, 1-200 chars.
-    with open(output_path, "r", encoding="utf-8") as f:
-        content = f.read()
+    content = output_path.read_text(encoding="utf-8")
     lines = [ln for ln in content.splitlines() if ln.strip()]
     assert len(lines) == 1, f"expected exactly 1 non-blank line, got {len(lines)}"
     assert 1 <= len(lines[0]) <= 200, f"line length {len(lines[0])} out of range"
